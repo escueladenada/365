@@ -1,0 +1,40 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+
+/* NAVBAR INDEX */
+.main-header { display: flex; justify-content: space-between; align-items: center; padding: 10px 5%; background: #fff; height: 50px; }
+.ms-logo { width: 108px; }
+.divider { color: #666; margin: 0 10px; font-size: 18px; font-weight: 100; }
+.product-name { font-weight: 600; font-size: 18px; color: #262626; }
+.user-circle { width: 32px; height: 32px; border: 1px solid #ccc; border-radius: 50%; background: #eee; }
+
+/* HERO INDEX */
+.hero-section { padding: 80px 10%; display: flex; align-items: center; min-height: 80vh; }
+.hero-container { display: flex; align-items: center; gap: 60px; max-width: 1200px; margin: 0 auto; }
+.hero-text h1 { font-size: 60px; font-weight: 700; line-height: 1; margin-bottom: 25px; color: #262626; }
+.hero-text p { font-size: 18px; margin-bottom: 40px; color: #262626; }
+.btn-black { background: #000; color: #fff; padding: 12px 35px; border: none; cursor: pointer; font-weight: 600; font-size: 16px; margin-right: 10px; }
+.btn-outline-grey { background: none; border: 1px solid #000; padding: 12px 35px; cursor: pointer; font-size: 16px; }
+.floating-icons { width: 100%; max-width: 520px; }
+
+/* LOGIN INICIO.HTML */
+.bg-ms-login { 
+    background-color: #f2f2f2; 
+    background-image: url('https://logincdn.msauth.net/shared/1.0/content/images/backgrounds/2_bc3d32a696895f78c19dfde5a0e56316.svg');
+    background-size: cover; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh;
+}
+.main-card { background: #fff; width: 440px; padding: 44px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); }
+.logo-custom { width: 108px; margin-bottom: 20px; }
+.login-title { font-size: 24px; font-weight: 600; margin-bottom: 15px; }
+.ms-input { width: 100%; border: none; border-bottom: 1px solid #666; padding: 8px 0; font-size: 16px; margin-bottom: 20px; outline: none; }
+.ms-input:focus { border-bottom: 2px solid #0067b8; }
+.links-group a { display: block; color: #0067b8; text-decoration: none; font-size: 13px; margin-bottom: 12px; }
+.btn-container { display: flex; justify-content: flex-end; margin-top: 10px; }
+.btn-ms-blue { background: #0067b8; color: #fff; padding: 8px 38px; border: none; cursor: pointer; font-size: 15px; }
+
+.options-box { background: #fff; width: 440px; padding: 12px 44px; margin-top: 20px; display: flex; align-items: center; box-shadow: 0 2px 6px rgba(0,0,0,0.1); cursor: pointer; }
+.options-box img { width: 24px; margin-right: 12px; }
+.options-box span { font-size: 15px; }
+
+.login-footer { position: fixed; bottom: 20px; right: 20px; font-size: 12px; }
+.login-footer a { color: #000; text-decoration: none; margin-left: 15px; }
+.hidden { display: none; }
